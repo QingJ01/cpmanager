@@ -1,11 +1,12 @@
 {
   "name": "cpmanager",
-  "version": "6.2",
+  "version": "6.3.1",
   "description": "To manage the addons package in Firefox.",
   "scripts": {
     "build": "web-ext build --filename cpmanager.xpi",
     "start": "web-ext run --verbose --pref devtools.console.stdout.chrome=true --pref devtools.console.stdout.content=true --pref extensions.experiments.enabled=true --pref xpinstall.signatures.required=false",
-    "lint": "eslint --ext .js,.jsm extension"
+    "lint": "eslint --ext .js,.jsm extension",
+    "test": "node tests/gesture-tab-position.test.js"
   },
   "author": "Mozilla Online Limited",
   "license": "MPL-2.0",
